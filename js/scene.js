@@ -456,8 +456,8 @@ export class Scene {
       c.textAlign = 'center';
       c.font = `700 ${small}px Gabarito, sans-serif`;
       c.fillText(place.name, px, py + radius + small * 1.3);
-    } else if (this.w < 560) {
-      // No room beside the planets on a phone.
+    } else if (this.w < 820) {
+      // No room beside the planets on phones and small windows.
       c.globalAlpha = zoom * 2 - 1;
       c.textAlign = 'center';
       c.font = '600 12px Gabarito, sans-serif';
